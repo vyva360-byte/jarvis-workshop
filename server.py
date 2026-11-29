@@ -1,4 +1,4 @@
-"""Open Jarvis server. Port from config.json (default 4733), bound to 127.0.0.1, serves ONLY viewer/.
+"""Jarvis Workshop server. Port from config.json (default 4733), bound to 127.0.0.1, serves ONLY viewer/.
 
 Run:  python server.py
 Everything the browser may reach is under viewer/. config.json, captures/ and
@@ -2522,7 +2522,7 @@ def main():
     port = STATE["cfg"].get("port", 4733)
     srv = ThreadingHTTPServer(("127.0.0.1", port), Handler)
     STATE["running_port"] = port
-    print(f"Open Jarvis on http://127.0.0.1:{port}  brain={STATE['brain']} ({current_entry()['model']})  notes={len(STATE['nodes'])}", flush=True)
+    print(f"Jarvis Workshop on http://127.0.0.1:{port}  brain={STATE['brain']} ({current_entry()['model']})  notes={len(STATE['nodes'])}", flush=True)
     srv.serve_forever()
 
 

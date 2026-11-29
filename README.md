@@ -1,10 +1,10 @@
-# Open Jarvis
+# Jarvis Workshop
 
 A voice assistant for your Windows PC with swappable AI brains, a 3D galaxy of your own notes, and real control of the machine it runs on.
 
 You talk, it answers out loud, and when you ask it to do something it does it: opens programs, moves windows, reads files, runs commands, watches your screen, starts background coding jobs. It runs on your PC, from one folder, with no installer and no account.
 
-![Open Jarvis answering a question from the sample notes](docs/answer.png)
+![Jarvis Workshop answering a question from the sample notes, then focusing a note](docs/demo.gif)
 
 ## What it does
 
@@ -49,8 +49,8 @@ All screenshots show the sample notes that ship in `sample-notes/`.
 You need Windows 10 or 11, [Python 3.10+](https://www.python.org/downloads/) and Chrome or Edge. The server itself uses only the Python standard library.
 
 ```powershell
-git clone https://github.com/vyva360-byte/open-jarvis.git
-cd open-jarvis
+git clone https://github.com/vyva360-byte/jarvis-workshop.git
+cd jarvis-workshop
 
 # one API key for the default brains (see "Brains" below for free and local options)
 setx OPENROUTER_API_KEY "your-key-here"
@@ -175,7 +175,7 @@ The browser suites need Node 22+ and Chrome. `live_voice_e2e.py` makes a real Az
 
 ## Credits and licences
 
-Open Jarvis is released under the [MIT licence](LICENSE). Bundled third-party work keeps its own licence; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md):
+Jarvis Workshop is released under the [MIT licence](LICENSE). Bundled third-party work keeps its own licence; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md):
 
 - Role presets from [modelscope/ultron](https://github.com/modelscope/ultron), Apache-2.0.
 - [3d-force-graph](https://github.com/vasturiano/3d-force-graph), MIT.

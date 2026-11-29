@@ -1,6 +1,6 @@
 # Third-party notices
 
-Open Jarvis itself is MIT licensed (see `LICENSE`). The files below are bundled from other projects and keep their own licences.
+Jarvis Workshop itself is MIT licensed (see `LICENSE`). The files below are bundled from other projects and keep their own licences.
 
 ## Role presets (`presets/`)
 
