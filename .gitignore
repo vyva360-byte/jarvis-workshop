@@ -1,0 +1,30 @@
+# Your own settings, keys and data never belong in the repository
+config.json
+config.json.bak*
+azure-realtime.json
+azure-speech.json
+*.key
+.env
+.env.*
+
+# Generated from your notes
+viewer/graph-data.js
+search-index.json
+
+# Runtime data
+jobs/
+captures/
+plugins/
+memory.db
+macros.json
+reminders.json
+*.log
+server.err
+*.bak*
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+shot*.png
+workspaces.json

@@ -1,0 +1,33 @@
+{
+  "port": 4733,
+  "notes_dir": "",
+  "boot_brain": "normal",
+  "brains": {
+    "normal": {
+      "provider": "openai",
+      "source": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallback": "google/gemini-3-flash-preview",
+      "api_key": "opencode:openrouter",
+      "extra_body": {}
+    },
+    "uncensored": {
+      "provider": "openai",
+      "source": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "api_key": "opencode:openrouter",
+      "extra_body": {},
+      "chat_only": true,
+      "triggers": [
+        "switch to your uncensored brain",
+        "go uncensored",
+        "uncensored mode",
+        "switch to venice",
+        "use venice"
+      ]
+    }
+  },
+  "settings": {}
+}

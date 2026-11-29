@@ -1,0 +1,5 @@
+{
+  "endpoint": "https://YOUR-RESOURCE.openai.azure.com",
+  "key": "PUT-YOUR-KEY-HERE",
+  "deployment": "gpt-realtime"
+}
